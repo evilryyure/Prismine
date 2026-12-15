@@ -1,6 +1,5 @@
 id = "prismine"
 name = "Prismine"
-icon = ".github/assets/icon.png"
 version = "0.2.7"
 description = "Prismine is an assisted mining mod for Horizon featuring target detection, a lightweight visual outline, and mining modes."
 authors = ["@ryyure"]
@@ -9,5 +8,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "5703d5f71691d5d0d20b21a3935ddd73bb2e590ee7b27074b4662c2f5beed82557dce768b4994c6f8a42380d81db3653e2dc028c5665332a12382574ea50427f"
+sha512 = "945de5128643738d8e8f571c267e1273c2716eea1003949619d343b4ab42c35f1d13ec187b597092b3797cd2d8830d5c68c5575e4d9056a1b28ed2a10dc6aa39"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
