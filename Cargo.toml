@@ -1,0 +1,11 @@
+[package]
+name = "prismine"
+version = "0.2.7"
+edition = "2024"
+description = "Prismine is an assisted mining mod for Horizon featuring target detection, a lightweight visual outline, and mining modes."
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+[package.metadata.horizon]
+sdk = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
