@@ -1,6 +1,6 @@
 id = "prismine"
 name = "Prismine"
-icon = "icon.png"
+icon = ".github/assets/icon.png"
 version = "0.2.7"
 description = "Prismine is an assisted mining mod for Horizon featuring target detection, a lightweight visual outline, and mining modes."
 authors = ["@ryyure"]
