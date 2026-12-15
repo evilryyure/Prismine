@@ -1,5 +1,3 @@
-<img src=".github/assets/icon.png" width="120" align="right" alt="Prismine icon">
-
 # Prismine
 
 ![Version](https://img.shields.io/badge/Version-v0.2.7-blue?style=flat-square)
